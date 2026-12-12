@@ -1,4 +1,5 @@
 overview
+
 in this project we work with a dataset available on Kaggle. The data includes information about customers of an e-commerce website, including the following:
 
 Avg. Session Length: Average session of in-store style advice sessions.
@@ -8,11 +9,17 @@ Length of Membership: How many years the customer has been a member.
 In this project, we suppose that the company is trying to decide whether to focus their efforts on their mobile app experience or their website. We are here to help them make a data-driven decision.
 
 objective
+
 This is a training project. This means that the data is not real and the project is for education purposes only. We suppose that a company is trying to decide whether to focus their efforts on their mobile app experience or their website. We are here to help them make a data-driven decision.
 
-technologies used 
+technologies used
+
 python
+
 pandas
+
 seaborn
-scikit-learn 
+
+scikit-learn
+
 joblib
